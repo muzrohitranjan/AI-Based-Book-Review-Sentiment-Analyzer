@@ -1,0 +1,16 @@
+{
+  "training_date": "2025-12-27T03:22:37.922994",
+  "training_samples": 40,
+  "testing_samples": 10,
+  "train_accuracy": 0.625,
+  "test_accuracy": 0.3,
+  "cv_mean_accuracy": 0.275,
+  "cv_std_accuracy": 0.09354143466934853,
+  "best_parameters": {
+    "C": 1,
+    "max_iter": 1000,
+    "solver": "lbfgs"
+  },
+  "feature_count": 27,
+  "vocabulary_size": 27
+}
